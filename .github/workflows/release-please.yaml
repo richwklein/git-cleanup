@@ -24,7 +24,7 @@ jobs:
           client-id: ${{ secrets.RELEASE_BOT_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}
 
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.2
         with:
           token: ${{ steps.app-token.outputs.token }}
           config-file: release-please-config.json
