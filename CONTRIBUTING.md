@@ -21,7 +21,7 @@ docs: clarify deployment steps
 
 - `main` is protected by a ruleset.
 - Work happens on feature branches. PRs only — no direct pushes to `main`.
-- Merges must be squash or rebase. No merge commits.
+- Merges are squash only. No merge commits or rebase merges.
 - Branch must be up to date with `main` before merging (strict status checks).
 - Commits must be signed (SSH or GPG signing required by ruleset).
 
