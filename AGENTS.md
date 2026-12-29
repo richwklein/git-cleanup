@@ -18,7 +18,7 @@ Breaking changes: append `!` after the type (e.g., `feat!: rename public API`) o
 
 - `main` is the default branch and is protected by a ruleset.
 - All work happens in feature branches merged via pull request.
-- Squash or rebase merges only — no merge commits.
+- Squash merges only — no merge commits, no rebase merges.
 - Branches must be up to date with `main` before merging (`strict_required_status_checks_policy`).
 
 ### Branch prefixes
